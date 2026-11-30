@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Sylwia Machoń</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, quiet | IDEA Oktawa at dusk, bands like stone and paper | PICTURE city photo behind the title, cover beside | COLOUR night stone, paper, copper | TYPE Cormorant Garamond + Manrope | LAYOUT title left, cover right; phone: cover, title, form */
+:root{color-scheme:dark;--bg:#101314;--panel:#171b1c;--paper:#e9e0d3;--ink:#f1e9df;--muted:#bdb4a8;--dark:#272522;--darkmuted:#5f584f;--copper:#bd8d6e;--copper2:#d4ae8d;--line:rgba(199,151,119,.28);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.7 var(--sans);font-weight:300;overflow-x:clip}
+a{color:var(--copper2)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+.label{font-size:13px;letter-spacing:.08em;color:var(--copper);margin-bottom:12px;font-weight:500}
+header{position:absolute;top:0;left:0;right:0;z-index:3}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-family:var(--serif);font-size:24px;display:flex;gap:10px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;margin-left:24px;font-size:14px;opacity:.85}
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:center;padding:110px 0 70px;background:#0c0e0f url(tlo_miasto.jpg) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,15,.94) 0%,rgba(12,14,15,.78) 45%,rgba(12,14,15,.35) 100%)}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,640px);gap:56px;align-items:center}
+.ksiazka-uklad{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:56px;align-items:center}
+.jasna .okladka-img{box-shadow:0 24px 50px rgba(39,37,34,.35)}
+h1{font-size:clamp(46px,6.4vw,84px);margin-bottom:18px}
+h1 em{color:var(--copper2)}
+.sub{font-family:var(--serif);font-size:25px;color:var(--ink);margin-bottom:28px;line-height:1.3}
+form{display:flex;gap:10px;flex-wrap:wrap;max-width:560px}
+input{flex:1;min-width:220px;padding:14px 16px;font:inherit;font-size:16px;background:rgba(10,12,13,.75);border:1px solid var(--line);color:var(--ink);border-radius:2px}
+button{padding:14px 22px;font:inherit;font-size:15px;font-weight:500;background:var(--copper);color:#16110c;border:0;border-radius:2px;cursor:pointer}
+.mala{font-size:14px;color:var(--muted);margin-top:10px;max-width:560px}
+.ok{color:var(--copper2)}
+.kup{margin-top:26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.kup-btn{padding:12px 22px;border:1px solid var(--copper);color:var(--copper2);font-size:15px;opacity:.65;cursor:not-allowed}
+.wkrotce{color:var(--muted);font-size:14px}
+.okladka-img{display:block;width:100%;max-width:340px;height:auto;margin-left:auto;box-shadow:0 30px 70px rgba(0,0,0,.7);border:1px solid var(--line)}
+section{padding:96px 0}
+.jasna{background:var(--paper);color:var(--dark)}
+.jasna .label{color:#9a6a4b}
+.jasna .mala{color:var(--darkmuted)}
+h2{font-size:clamp(38px,4.6vw,58px);margin-bottom:28px}
+.opis{max-width:760px}
+.opis p{margin-bottom:18px;font-size:18px}
+.motto{font-family:var(--serif);font-style:italic;font-size:28px;color:#9a6a4b;margin-bottom:22px!important}
+.karty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.karta{background:var(--panel);border:1px solid var(--line);padding:30px 28px}
+.karta h3{font-size:30px;margin-bottom:12px;color:var(--ink)}
+.karta p{font-size:15.5px;color:var(--muted)}
+.cytat{text-align:center}
+.cytat blockquote{font-family:var(--serif);font-size:clamp(34px,4.4vw,56px);line-height:1.15;max-width:820px;margin:0 auto}
+.cytat blockquote em{color:#9a6a4b}
+.pod-cytatem{max-width:680px;margin:40px auto 0;text-align:left;font-size:18px}
+.pod-cytatem p{margin-bottom:16px}
+.autorka{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.autorka img{width:100%;height:auto;display:block;border:1px solid var(--line);position:sticky;top:30px}
+.omnie p{margin-bottom:16px;color:var(--muted)}
+.omnie h3{font-size:30px;color:var(--copper2);margin:34px 0 12px}
+.koniec{text-align:center}
+.koniec h2{margin-bottom:22px}
+.koniec form{justify-content:center;margin:0 auto}
+.koniec .mala{margin-left:auto;margin-right:auto}
+.koniec input{background:#fff;color:var(--dark);border-color:#cdbfae}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.robocza{text-align:center;font-size:13px;color:var(--muted);padding:0 16px 24px}
+@media(max-width:820px){nav{display:none}.hero{padding:96px 0 56px;min-height:0}.hero::before{background:linear-gradient(180deg,rgba(12,14,15,.55) 0%,rgba(12,14,15,.92) 55%)}.hero .wrap{grid-template-columns:1fr;gap:30px}.okladka-img{max-width:220px;margin:0 auto;order:-1}.ksiazka-uklad,.karty,.autorka{grid-template-columns:1fr}.autorka img{position:static;max-width:520px}section{padding:68px 0}.sub{font-size:22px}}
+</style>
+
+<header><div class="wrap"><div class="logo"><svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="none" stroke="#bd8d6e" stroke-width="6"/></svg>Sylwia Machoń</div>
+<nav><a href="#ksiazka">Książka</a><a href="#swiat">Świat</a><a href="#autorka">O mnie</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div><div class="label">Premiera w 2027</div>
+<h1>Prawda,<br><em>która nie ma racji</em></h1>
+<p class="sub">Powieść fantasy o królestwie strojonym jak instrument.</p>
+<form class="zapis"><input id="email1" type="email" placeholder="Twój adres e-mail" aria-label="Adres e-mail"><button>Daj mi znać o premierze</button></form>
+<p class="mala ok" hidden>To tylko podgląd. Adres nigdzie się nie zapisał.</p>
+<p class="mala">Napiszę do Ciebie kilka razy do premiery: o książce, o świecie i o tym, kiedy będzie można ją kupić. Wypiszesz się jednym kliknięciem.</p>
+<p class="mala">Zapisując się, zgadzasz się na otrzymywanie wiadomości. Szczegóły w <a href="#">polityce prywatności</a>.</p>
+<p class="kup"><span class="kup-btn" aria-disabled="true">Kup książkę</span><span class="wkrotce">e-book i wydanie papierowe, wkrótce po premierze</span></p></div>
+</div></div>
+
+<section id="ksiazka" class="jasna"><div class="wrap ksiazka-uklad"><div class="opis"><div class="label">O książce</div><h2>Pięć minut</h2>
+<p class="motto">„Jak na górze, tak na dole.”</p>
+<p>Elian urodził się w samo południe, Amias pięć minut później. W królestwie, w którym od pokoleń nie było wojny, a miasta stroi się jak instrumenty, to wystarczy, żeby jeden z braci dostał kiedyś koronę, a drugi słyszał za plecami „znowu po bracie”.</p>
+<p>Aurelia, córka przyjaciół króla, zna obu od dziecka i widzi, co dzieje się między ludźmi, zanim oni sami to nazwą. Kiedy ósmy ton na moście w Oktawie zaczyna gasnąć odrobinę za wolno, każde z nich usłyszy to inaczej. Wystarczy, że każdy przemilczy swój kawałek.</p></div>
+<img class="okladka-img" src="okladka.jpg" alt="Okładka: Prawda, która nie ma racji, Sylwia Machoń" width="945" height="1418"></div></section>
+
+<section id="swiat"><div class="wrap"><div class="label">Świat</div><h2>Gdzie to się dzieje</h2>
+<div class="karty">
+<div class="karta"><h3>Oktawa</h3><p>Stolica Pleromy zbudowana na planie ośmiokąta. Schodzi ku rzece ośmioma tarasami, a każdy taras to osobna dzielnica.</p></div>
+<div class="karta"><h3>Szkło Chronosu</h3><p>Czarne szkło z lodowatego dna Chronosu, wydobywane przez Głębników. Pod wodą śpiewa, ale słyszą to tylko ci, którzy mają Słuch Głębinowy. Nastrojone przez Strojników, kilka godzin przed burzą zaczyna drżeć i śpiewać. Sanatorzy nasłuchują nim ciała, a w Świątyni nasłuchuje się nim przysiąg i ślubów. Odpowiada, ale nie mówi, na co.</p></div>
+<div class="karta"><h3>Kolegium Współbrzmienia</h3><p>Szkoła na wzgórzu w Sonorze, zbudowana wokół ośmiokątnego dziedzińca. Uczy się tu słuchać kamienia i wody, a potem zapisywać to, co brzmi inaczej, niż powinno. Wieczorem kamerton w fontannie podaje dźwięk, przy którym gasi się świece.</p></div>
+</div></div></section>
+
+<section class="jasna cytat"><div class="wrap"><div class="label">Z książki</div>
+<blockquote>„Miałbyś pewność. To nie to samo co <em>racja</em>.”</blockquote>
+<div class="pod-cytatem"><p>W tej historii nie trzeba wymyślać kłamstwa, żeby skrzywdzić drugiego człowieka. Czasem wystarczy prawdziwy szczegół, któremu przypisano niewłaściwe znaczenie. Wniosek może być logiczny, a mimo to niesprawiedliwy.</p>
+<p>To opowieść o odpowiedzialności za własne odczytania. O wiedzy, która potrzebuje pokory. O relacjach wystawionych na próbę i o świecie, który może utracić zdolność słuchania, jeśli jego mieszkańcy przestaną słuchać siebie.</p></div></div></section>
+
+<section id="autorka"><div class="wrap autorka"><img src="szklo_kamerton.jpg" alt="Szkło Chronosu i kamerton na kamiennym brzegu rzeki" width="1672" height="941">
+<div class="omnie"><div class="label">O mnie</div><h2>Cześć, jestem Sylwia</h2>
+<p>Nie lubię dużo mówić o sobie, łatwiej przychodzi mi opowiadanie historii. Od 17 lat mieszkam w Irlandii. Mam ścisłe wykształcenie i pracuję w biofarmacji, ale po godzinach od zawsze ciągnęło mnie w drugą stronę: do symboliki, historii, filozofii, dawnych religii i mistycyzmu. Lubię sprawdzać, jak idee i pytania zadawane od wieków splatają się ze sobą.</p>
+<p>Kiedy nie pracuję nad książką, najpewniej czytam fantasy, sprawdzam, co potrafią nowe narzędzia AI, albo jestem na treningu. Ruch dobrze porządkuje głowę po całym dniu myślenia.</p>
+<h3>Jak powstała „Prawda, która nie ma racji”?</h3>
+<p>Pomysł, świat Pleromy i bohaterowie są moje. Najtrudniejsze było pilnowanie spójności. Myślę o tej książce cały czas i pamiętam prawie wszystkie szczegóły, a kiedy coś się nie zgadza, sprawdzam i szukam, dopóki nie znajdę przyczyny. Każdy wątek, nazwa i drobiazg mają pasować do całości, a to, co w tej historii najważniejsze, zostaje pod powierzchnią i nie pada wprost. W pracy korzystam z narzędzi AI jako wsparcia przy burzy mózgów i szlifowaniu języka. Piszę o tym otwarcie, bo wolę, żeby czytelnicy dowiedzieli się tego ode mnie.</p>
+<p>Chciałabym, żeby po ostatniej stronie została ciekawość tego świata, ciepło do bohaterów mimo ich błędów i odrobina niepokoju o to, jak łatwo pomylić się w dobrej wierze. A kilka pytań niech zostanie na dłużej.</p></div></div></section>
+
+<section class="jasna koniec"><div class="wrap"><h2>Chcesz wiedzieć, kiedy wyjdzie?</h2>
+<form class="zapis"><input id="email2" type="email" placeholder="Twój adres e-mail" aria-label="Adres e-mail"><button>Daj mi znać o premierze</button></form>
+<p class="mala ok" hidden>To tylko podgląd. Adres nigdzie się nie zapisał.</p>
+<p class="mala">Kilka wiadomości do premiery i jedna, kiedy ruszy sprzedaż.</p>
+<p class="mala">Zapisując się, zgadzasz się na otrzymywanie wiadomości. Szczegóły w <a href="#">polityce prywatności</a>.</p></div></section>
+
+<footer><div class="wrap"><span>© Sylwia Machoń</span><span><a href="#">Instagram</a> · <a href="#">Kontakt</a> · <a href="#">Polityka prywatności</a></span></div></footer>
+<p class="robocza">Wersja robocza, widoczna tylko dla Ciebie.</p>
+<script>{document.querySelectorAll(".zapis").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();f.nextElementSibling.hidden=false})})}</script>
+
+</body></html>
