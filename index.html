@@ -61,6 +61,28 @@ h2{font-size:clamp(38px,4.6vw,58px);margin-bottom:28px}
 footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .robocza{text-align:center;font-size:13px;color:var(--muted);padding:0 16px 24px}
+.zapis-btn{display:inline-block;padding:14px 22px;font-size:15px;font-weight:500;background:var(--copper);color:#16110c;text-decoration:none;border-radius:2px}
+#mlb2-49291768{max-width:460px;margin:0 auto;text-align:left;color:var(--dark)}
+#mlb2-49291768 form{display:block;max-width:none;margin:0}
+#mlb2-49291768 .ml-form-checkboxRow input{flex:none;min-width:0;padding:0;border:0}
+#mlb2-49291768 .ml-form-embedHeader img{display:block;width:100%;height:auto;margin-bottom:22px;border:1px solid #cdbfae}
+#mlb2-49291768 h4{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;margin-bottom:8px}
+#mlb2-49291768 .ml-form-embedContent p,#mlb2-49291768 .ml-form-successContent p{font-size:15.5px;color:var(--darkmuted);margin-bottom:18px}
+#mlb2-49291768 input[type=email]{width:100%;min-width:0;padding:14px 16px;font:inherit;font-size:16px;background:#fff;color:var(--dark);border:1px solid #cdbfae;border-radius:2px}
+#mlb2-49291768 .ml-form-checkboxRow{margin:14px 0}
+#mlb2-49291768 .ml-form-checkboxRow label{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--darkmuted);line-height:1.5;cursor:pointer}
+#mlb2-49291768 .ml-form-checkboxRow input{width:18px;height:18px;margin-top:2px;flex:none;accent-color:var(--copper)}
+#mlb2-49291768 .ml-form-checkboxRow a{color:#9a6a4b}
+#mlb2-49291768 .ml-form-recaptcha{margin:0 0 16px}
+#mlb2-49291768 .ml-form-embedSubmit button{width:100%}
+#mlb2-49291768 .ml-error input[type=email]{border-color:#b3261e}
+#mlb2-49291768 .ml-error .label-description,#mlb2-49291768 .ml-error .label-description a{color:#b3261e}
+#mlb2-49291768 .ml-form-recaptcha.ml-error iframe{border:1px solid #b3261e}
+#mlb2-49291768 .ml-form-embedSubmitLoad{display:inline-block;width:20px;height:20px}
+#mlb2-49291768 .ml-form-embedSubmitLoad:after{content:"";display:block;width:11px;height:11px;margin:1px;border-radius:50%;border:4px solid #16110c;border-color:#16110c #16110c #16110c transparent;animation:mlspin 1.2s linear infinite}
+@keyframes mlspin{to{transform:rotate(360deg)}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:380px){#mlb2-49291768 .g-recaptcha{transform:scale(.86);transform-origin:0 0}}
 @media(max-width:820px){nav{display:none}.hero{padding:96px 0 56px;min-height:0}.hero::before{background:linear-gradient(180deg,rgba(12,14,15,.55) 0%,rgba(12,14,15,.92) 55%)}.hero .wrap{grid-template-columns:1fr;gap:30px}.okladka-img{max-width:220px;margin:0 auto;order:-1}.ksiazka-uklad,.karty,.autorka{grid-template-columns:1fr}.autorka img{position:static;max-width:520px}section{padding:68px 0}.sub{font-size:22px}}
 </style>
 
@@ -71,8 +93,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <div><div class="label">Premiera w 2027</div>
 <h1>Prawda,<br><em>która nie ma racji</em></h1>
 <p class="sub">Powieść fantasy o królestwie strojonym jak instrument.</p>
-<form class="zapis"><input id="email1" type="email" placeholder="Twój adres e-mail" aria-label="Adres e-mail"><button>Daj mi znać o premierze</button></form>
-<p class="mala ok" hidden>To tylko podgląd. Adres nigdzie się nie zapisał.</p>
+<a class="zapis-btn" href="#zapis">Daj mi znać o premierze</a>
 <p class="mala">Napiszę do Ciebie kilka razy do premiery: o książce, o świecie i o tym, kiedy będzie można ją kupić. Wypiszesz się jednym kliknięciem.</p>
 <p class="mala">Zapisując się, zgadzasz się na otrzymywanie wiadomości. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</p>
 <p class="kup"><span class="kup-btn" aria-disabled="true">Kup książkę</span><span class="wkrotce">e-book i wydanie papierowe, wkrótce po premierze</span></p></div>
@@ -104,13 +125,30 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <p>Pomysł, świat Pleromy i bohaterowie są moje. Najtrudniejsze było pilnowanie spójności. Myślę o tej książce cały czas i pamiętam prawie wszystkie szczegóły, a kiedy coś się nie zgadza, sprawdzam i szukam, dopóki nie znajdę przyczyny. Każdy wątek, nazwa i drobiazg mają pasować do całości, a to, co w tej historii najważniejsze, zostaje pod powierzchnią i nie pada wprost. W pracy korzystam z narzędzi AI jako wsparcia przy burzy mózgów i szlifowaniu języka. Piszę o tym otwarcie, bo wolę, żeby czytelnicy dowiedzieli się tego ode mnie.</p>
 <p>Chciałabym, żeby po ostatniej stronie została ciekawość tego świata, ciepło do bohaterów mimo ich błędów i odrobina niepokoju o to, jak łatwo pomylić się w dobrej wierze. A kilka pytań niech zostanie na dłużej.</p></div></div></section>
 
-<section class="jasna koniec"><div class="wrap"><h2>Chcesz wiedzieć, kiedy wyjdzie?</h2>
-<form class="zapis"><input id="email2" type="email" placeholder="Twój adres e-mail" aria-label="Adres e-mail"><button>Daj mi znać o premierze</button></form>
-<p class="mala ok" hidden>To tylko podgląd. Adres nigdzie się nie zapisał.</p>
+<section id="zapis" class="jasna koniec"><div class="wrap"><h2>Chcesz wiedzieć, kiedy wyjdzie?</h2>
 <p class="mala">Kilka wiadomości do premiery i jedna, kiedy ruszy sprzedaż.</p>
-<p class="mala">Zapisując się, zgadzasz się na otrzymywanie wiadomości. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</p></div></section>
+<div id="mlb2-49291768" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49291768">
+<div class="ml-form-embedWrapper embedForm">
+<div class="ml-form-embedHeader"><img src="https://storage.mlcdn.com/account_image/2836698/oxgQQBZkr98i5rTltgYutPi4sxuzgGihc4goYjBT.jpg" alt=""></div>
+<div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+<div class="ml-form-embedContent"><h4>Daj mi znać o premierze</h4><p>Napiszę do Ciebie kilka razy do premiery: o książce, o świecie i o tym, kiedy będzie można ją kupić. Wypiszesz się jednym kliknięciem.</p></div>
+<form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2836698/forms/205605616765371671/subscribe" data-code="" method="post" target="_blank">
+<div class="ml-form-formContent"><div class="ml-form-fieldRow ml-last-item"><div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+<input aria-label="Adres e-mail" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Adres e-mail" autocomplete="email">
+</div></div></div>
+<div class="ml-form-checkboxRow ml-validate-required"><label class="checkbox"><input type="checkbox"><div class="label-description"><p>Zapisując się, zgadzam się na otrzymywanie wiadomości o książce. Szczegóły w&nbsp;<span><a href="https://sylwiamachonksiazki-hub.github.io/strona-ksiazki/polityka-prywatnosci.html" target="_blank">polityce prywatności</a></span></p></div></label></div>
+<div class="ml-form-recaptcha ml-validate-required"><script src="https://www.google.com/recaptcha/api.js"></script><div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div></div>
+<input type="hidden" name="ml-submit" value="1">
+<div class="ml-form-embedSubmit"><button type="submit" class="primary">Daj mi znać o premierze</button><button disabled="disabled" style="display:none" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Wysyłam…</span></button></div>
+<input type="hidden" name="anticsrf" value="true">
+</form></div>
+<div class="ml-form-successBody row-success" style="display:none"><div class="ml-form-successContent"><h4>Dziękuję!</h4><p>Sprawdź skrzynkę i kliknij link potwierdzający zapis.</p></div></div>
+</div></div>
+<script>function ml_webform_success_49291768(){var $=ml_jQuery||jQuery;$('.ml-subscribe-form-49291768 .row-success').show();$('.ml-subscribe-form-49291768 .row-form').hide();}</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+<script>fetch("https://assets.mailerlite.com/jsonp/2836698/forms/205605616765371671/takel")</script>
+</div></section>
 
 <footer><div class="wrap"><span>© Sylwia Machoń</span><span><a href="#">Instagram</a> · <a href="#">Kontakt</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></div></footer>
-<script>{document.querySelectorAll(".zapis").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();f.nextElementSibling.hidden=false})})}</script>
 
 </body></html>
