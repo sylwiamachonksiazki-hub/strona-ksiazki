@@ -58,11 +58,13 @@ h2{font-size:clamp(38px,4.6vw,58px);margin-bottom:28px}
 .koniec form{justify-content:center;margin:0 auto}
 .koniec .mala{margin-left:auto;margin-right:auto}
 .koniec input{background:#fff;color:var(--dark);border-color:#cdbfae}
-footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer{padding:14px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .logo .znak{display:block;width:40px;height:40px;mix-blend-mode:screen;clip-path:polygon(28% 1%,72% 1%,99% 28%,99% 72%,72% 99%,28% 99%,1% 72%,1% 28%)}
-.stopka-obraz{width:min(300px,70%);margin:0 auto 18px}
-.stopka-obraz img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 5%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
+.stopka-obraz{width:min(480px,100%)}
+.stopka-tekst{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+@media(max-width:820px){footer .wrap{flex-direction:column;align-items:flex-start}.stopka-tekst{align-items:flex-start}}
+.stopka-obraz img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 4%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
 .robocza{text-align:center;font-size:13px;color:var(--muted);padding:0 16px 24px}
 .zapis-btn{display:inline-block;padding:14px 22px;font-size:15px;font-weight:500;background:var(--copper);color:#16110c;text-decoration:none;border-radius:2px}
 #mlb2-49291768{max-width:460px;margin:0 auto;text-align:left;color:var(--dark)}
@@ -104,8 +106,10 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 
 <section id="ksiazka" class="jasna"><div class="wrap ksiazka-uklad"><div class="opis"><div class="label">O książce</div><h2>Pięć minut</h2>
 <p class="motto">„Jak na górze, tak na dole.”</p>
-<p>Elian urodził się w samo południe, Amias pięć minut później. W królestwie, w którym od pokoleń nie było wojny, a miasta stroi się jak instrumenty, to wystarczy, żeby jeden z braci dostał kiedyś koronę, a drugi słyszał za plecami „znowu po bracie”.</p>
-<p>Aurelia, córka przyjaciół króla, zna obu od dziecka i widzi, co dzieje się między ludźmi, zanim oni sami to nazwą. Kiedy ósmy ton na moście w Oktawie zaczyna gasnąć odrobinę za wolno, każde z nich usłyszy to inaczej. Wystarczy, że każdy przemilczy swój kawałek.</p></div>
+<p>Pięć minut. Tyle dzieli narodziny Eliana i Amiasa.</p>
+<p>Elian przyszedł na świat w chwili Wielkiego Zenitu i dostanie koronę. Amias urodził się chwilę po nim i dostanie tarczę. W Pleromie, gdzie od pokoleń nie było wojny, a miasta stroi się jak instrumenty, nikt tego nie kwestionuje. Prawo jest jasne, a niebo zdaje się je potwierdzać.</p>
+<p>Tylko Amias od dziecka słyszy za plecami: „znowu po bracie”.</p>
+<p>Aurelia, córka Wielkiego Kanclerza, zna braci od dziecka i widzi, co dzieje się między ludźmi, zanim oni sami to nazwą. Kiedy ósmy ton na Moście Świętego Echa gaśnie odrobinę wolniej niż pozostałe, każde z trojga słyszy w tym coś innego. Wystarczy, że każde przemilczy swój kawałek.</p></div>
 <img class="okladka-img" src="okladka-2026-11-30.jpg" alt="Okładka: Prawda, która nie ma racji, Sylwia Machoń" width="800" height="1200"></div></section>
 
 <section id="swiat"><div class="wrap"><div class="label">Świat</div><h2>Gdzie to się dzieje</h2>
@@ -153,6 +157,6 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 <script>fetch("https://assets.mailerlite.com/jsonp/2836698/forms/205605616765371671/takel")</script>
 </div></section>
 
-<footer><div class="stopka-obraz"><img src="logo/stopka-2026-12-01.jpg" width="1400" height="422" alt="Jak na górze, tak na dole. Sylwia Machoń" loading="lazy"></div><div class="wrap"><span>© Sylwia Machoń</span><span><a href="#">Instagram</a> · <a href="#">Kontakt</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></div></footer>
+<footer><div class="wrap"><div class="stopka-obraz"><img src="logo/stopka-ciasna-2026-12-01.jpg" width="1200" height="311" alt="Jak na górze, tak na dole. Sylwia Machoń" loading="lazy"></div><div class="stopka-tekst"><span>© Sylwia Machoń</span><span><a href="#">Instagram</a> · <a href="#">Kontakt</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></div></div></footer>
 
 </body></html>
