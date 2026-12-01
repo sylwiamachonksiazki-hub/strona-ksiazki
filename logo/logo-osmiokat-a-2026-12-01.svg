@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Ośmiokąt: Oktawa z góry"><defs><linearGradient id="ga" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="100"><stop offset="0" stop-color="#e2c29e"/><stop offset=".55" stop-color="#c99a76"/><stop offset="1" stop-color="#a87b5d"/></linearGradient></defs>
+<g fill="none" stroke="url(#ga)" stroke-linejoin="miter">
+<polygon points="94.35,68.37 68.37,94.35 31.63,94.35 5.65,68.37 5.65,31.63 31.63,5.65 68.37,5.65 94.35,31.63" stroke-width="5.5"/>
+<polygon points="80.49,62.63 62.63,80.49 37.37,80.49 19.51,62.63 19.51,37.37 37.37,19.51 62.63,19.51 80.49,37.37" stroke-width="3.5"/>
+</g>
+<polygon points="63.86,55.74 55.74,63.86 44.26,63.86 36.14,55.74 36.14,44.26 44.26,36.14 55.74,36.14 63.86,44.26" fill="url(#ga)"/>
+<polygon points="55.54,52.30 52.30,55.54 47.70,55.54 44.46,52.30 44.46,47.70 47.70,44.46 52.30,44.46 55.54,47.70" fill="#101314"/>
+</svg>

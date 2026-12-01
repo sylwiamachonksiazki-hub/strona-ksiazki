@@ -59,7 +59,10 @@ h2{font-size:clamp(38px,4.6vw,58px);margin-bottom:28px}
 .koniec .mala{margin-left:auto;margin-right:auto}
 .koniec input{background:#fff;color:var(--dark);border-color:#cdbfae}
 footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo .znak{display:block;width:40px;height:40px;mix-blend-mode:screen;clip-path:polygon(28% 1%,72% 1%,99% 28%,99% 72%,72% 99%,28% 99%,1% 72%,1% 28%)}
+.stopka-obraz{max-width:900px;margin:0 auto 26px;padding:0 16px}
+.stopka-obraz img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 5%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
 .robocza{text-align:center;font-size:13px;color:var(--muted);padding:0 16px 24px}
 .zapis-btn{display:inline-block;padding:14px 22px;font-size:15px;font-weight:500;background:var(--copper);color:#16110c;text-decoration:none;border-radius:2px}
 #mlb2-49291768{max-width:460px;margin:0 auto;text-align:left;color:var(--dark)}
@@ -86,7 +89,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media(max-width:820px){nav{display:none}.hero{padding:96px 0 56px;min-height:0}.hero::before{background:linear-gradient(180deg,rgba(12,14,15,.55) 0%,rgba(12,14,15,.92) 55%)}.hero .wrap{grid-template-columns:1fr;gap:30px}.okladka-img{max-width:220px;margin:0 auto;order:-1}.ksiazka-uklad,.karty,.autorka{grid-template-columns:1fr}.autorka img{position:static;max-width:520px}section{padding:68px 0}.sub{font-size:22px}}
 </style>
 
-<header><div class="wrap"><div class="logo"><svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="none" stroke="#bd8d6e" stroke-width="6"/></svg>Sylwia Machoń</div>
+<header><div class="wrap"><div class="logo"><img class="znak" src="logo/znak-naglowek-2026-12-01.png" width="40" height="40" alt="">Sylwia Machoń</div>
 <nav><a href="#ksiazka">Książka</a><a href="#swiat">Świat</a><a href="#autorka">O mnie</a></nav></div></header>
 
 <div class="hero"><div class="wrap">
@@ -150,6 +153,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <script>fetch("https://assets.mailerlite.com/jsonp/2836698/forms/205605616765371671/takel")</script>
 </div></section>
 
-<footer><div class="wrap"><span>© Sylwia Machoń</span><span><a href="#">Instagram</a> · <a href="#">Kontakt</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></div></footer>
+<footer><div class="stopka-obraz"><img src="logo/stopka-2026-12-01.jpg" width="1400" height="422" alt="Jak na górze, tak na dole. Sylwia Machoń" loading="lazy"></div><div class="wrap"><span>© Sylwia Machoń</span><span><a href="#">Instagram</a> · <a href="#">Kontakt</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span></div></footer>
 
 </body></html>
