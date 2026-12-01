@@ -50,7 +50,7 @@ h2{font-size:clamp(38px,4.6vw,58px);margin-bottom:28px}
 .pod-cytatem{max-width:680px;margin:40px auto 0;text-align:left;font-size:18px}
 .pod-cytatem p{margin-bottom:16px}
 .autorka{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
-.autorka img{width:100%;height:auto;display:block;border:1px solid var(--line);position:sticky;top:30px}
+#autorka{background:linear-gradient(90deg,rgba(12,14,15,.25) 0%,rgba(12,14,15,.55) 38%,rgba(12,14,15,.9) 58%,rgba(12,14,15,.94) 100%),#0c0e0f url(szklo_kamerton.jpg) left center/cover no-repeat}
 .omnie p{margin-bottom:16px;color:var(--muted)}
 .omnie h3{font-size:30px;color:var(--copper2);margin:34px 0 12px}
 .koniec{text-align:center}
@@ -95,7 +95,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 @keyframes mlspin{to{transform:rotate(360deg)}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
 @media(max-width:380px){#mlb2-49291768 .g-recaptcha{transform:scale(.86);transform-origin:0 0}}
-@media(max-width:820px){nav{display:none}.hero{padding:96px 0 56px;min-height:0}.hero::before{background:linear-gradient(180deg,rgba(12,14,15,.55) 0%,rgba(12,14,15,.92) 55%)}.hero .wrap{grid-template-columns:1fr;gap:30px}.okladka-img{max-width:220px;margin:0 auto;order:-1}.ksiazka-uklad,.karty,.autorka{grid-template-columns:1fr}.autorka img{position:static;max-width:520px}section{padding:68px 0}.sub{font-size:22px}}
+@media(max-width:820px){nav{display:none}.hero{padding:96px 0 56px;min-height:0}.hero::before{background:linear-gradient(180deg,rgba(12,14,15,.55) 0%,rgba(12,14,15,.92) 55%)}.hero .wrap{grid-template-columns:1fr;gap:30px}.okladka-img{max-width:220px;margin:0 auto;order:-1}.ksiazka-uklad,.karty,.autorka{grid-template-columns:1fr}.autorka-puste{display:none}#autorka{background:linear-gradient(180deg,rgba(12,14,15,.7) 0%,rgba(12,14,15,.9) 100%),#0c0e0f url(szklo_kamerton.jpg) center/cover no-repeat}section{padding:68px 0}.sub{font-size:22px}}
 </style>
 
 <header><div class="wrap"><div class="logo"><img class="znak" src="logo/znak-naglowek-2026-12-01.png" width="40" height="40" alt="">Sylwia Machoń</div>
@@ -131,7 +131,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 <div class="pod-cytatem"><p>W tej historii nie trzeba wymyślać kłamstwa, żeby skrzywdzić drugiego człowieka. Czasem wystarczy prawdziwy szczegół, któremu przypisano niewłaściwe znaczenie. Wniosek może być logiczny, a mimo to niesprawiedliwy.</p>
 <p>To opowieść o odpowiedzialności za własne odczytania. O wiedzy, która potrzebuje pokory. O relacjach wystawionych na próbę i o świecie, który może utracić zdolność słuchania, jeśli jego mieszkańcy przestaną słuchać siebie.</p></div></div></section>
 
-<section id="autorka"><div class="wrap autorka"><img src="szklo_kamerton.jpg" alt="Szkło Chronosu i kamerton na kamiennym brzegu rzeki" width="1672" height="941">
+<section id="autorka"><div class="wrap autorka"><div class="autorka-puste" aria-hidden="true"></div>
 <div class="omnie"><div class="label">O mnie</div><h2>Cześć, jestem Sylwia</h2>
 <p>Nie lubię dużo mówić o sobie, łatwiej przychodzi mi opowiadanie historii. Od 17 lat mieszkam w Irlandii. Mam ścisłe wykształcenie i pracuję w biofarmacji, ale po godzinach od zawsze ciągnęło mnie w drugą stronę: do symboliki, historii, filozofii, dawnych religii i mistycyzmu. Lubię sprawdzać, jak idee i pytania zadawane od wieków splatają się ze sobą.</p>
 <p>Kiedy nie pracuję nad książką, najpewniej czytam fantasy, sprawdzam, co potrafią nowe narzędzia AI, albo jestem na treningu. Ruch dobrze porządkuje głowę po całym dniu myślenia.</p>
